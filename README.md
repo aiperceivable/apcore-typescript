@@ -1,3 +1,12 @@
+> [!IMPORTANT]
+> **This repository is frozen.** The `aiperceivable` organization is no longer
+> maintained; development has moved to [`apstack`](https://github.com/apstack).
+>
+> The TypeScript SDK now lives in the
+> [`apstack/apcore`](https://github.com/apstack/apcore/tree/main/typescript) monorepo.
+> This repository is kept for historical reference only and receives no further
+> updates, releases, or fixes.
+
 <div align="center">
   <img src="https://raw.githubusercontent.com/aiperceivable/apcore/main/apcore-logo.svg" alt="apcore logo" width="200"/>
 </div>
