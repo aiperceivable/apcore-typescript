@@ -1,11 +1,17 @@
-> [!IMPORTANT]
-> **This repository is frozen.** The `aiperceivable` organization is no longer
-> maintained; development has moved to [`apstack`](https://github.com/apstack).
+> [!WARNING]
+> **This repository is no longer maintained.**
 >
-> The TypeScript SDK now lives in the
-> [`apstack/apcore`](https://github.com/apstack/apcore/tree/main/typescript) monorepo.
-> This repository is kept for historical reference only and receives no further
-> updates, releases, or fixes.
+> The `apcore` TypeScript SDK has been migrated and consolidated into the **[apstack/apcore](https://github.com/apstack/apcore)** monorepo (under [`typescript/`](https://github.com/apstack/apcore/tree/main/typescript)). All development, releases, issue tracking, and security fixes now happen there.
+>
+> This repository is kept for historical reference only and will not receive further updates, bug fixes, security patches, or releases. Please open all issues, discussions, and pull requests in the new repository.
+>
+> - **New repository:** [apstack/apcore](https://github.com/apstack/apcore)
+> - **Package location:** [`typescript/`](https://github.com/apstack/apcore/tree/main/typescript) — installation is unchanged: `npm install apcore-js`
+> - **Documentation:** [apcore.apstack.org](https://apcore.apstack.org/)
+>
+> No API or code changes are required to migrate. Point your dependency, CI, and remote URLs at the new repository.
+
+---
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/aiperceivable/apcore/main/apcore-logo.svg" alt="apcore logo" width="200"/>
